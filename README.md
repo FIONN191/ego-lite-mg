@@ -14,7 +14,7 @@
 
 ### v1 · 54 s · 卡点版（128 BPM，Don Toliver《No Pole》）
 
-<video src="media/ego-lite_v1_54s.mp4" poster="media/posters/v1.jpg" controls muted playsinline width="540"></video>
+<video src="https://github.com/FIONN191/ego-lite-mg/raw/main/media/ego-lite_v1_54s.mp4" poster="media/posters/v1.jpg" controls muted playsinline width="540"></video>
 
 [▶ 直接打开 v1（mp4）](media/ego-lite_v1_54s.mp4) · 分镜：[docs/STORYBOARD.md](docs/STORYBOARD.md)
 
@@ -22,7 +22,7 @@
 
 ### v2 · 26 s · 参考片结构版（Shazam 式流程 + 同步歌词形式）
 
-<video src="media/ego-lite_v2_26s.mp4" poster="media/posters/v2.jpg" controls muted playsinline width="540"></video>
+<video src="https://github.com/FIONN191/ego-lite-mg/raw/main/media/ego-lite_v2_26s.mp4" poster="media/posters/v2.jpg" controls muted playsinline width="540"></video>
 
 [▶ 直接打开 v2（mp4）](media/ego-lite_v2_26s.mp4) · 分镜：[docs/STORYBOARD_v2.md](docs/STORYBOARD_v2.md)
 
