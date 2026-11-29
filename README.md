@@ -14,7 +14,7 @@
 
 ### v1 · 54 s · 卡点版（128 BPM，Don Toliver《No Pole》）
 
-<video src="https://github.com/FIONN191/ego-lite-mg/raw/main/media/ego-lite_v1_54s.mp4" poster="media/posters/v1.jpg" controls muted playsinline width="540"></video>
+<a href="media/ego-lite_v1_54s.mp4"><img src="media/preview_v1.webp" width="540" alt="ego(lite) v1 预览（静音动图，点击观看带声音的完整版）"></a>
 
 [▶ 直接打开 v1（mp4）](media/ego-lite_v1_54s.mp4) · 分镜：[docs/STORYBOARD.md](docs/STORYBOARD.md)
 
@@ -22,13 +22,13 @@
 
 ### v2 · 26 s · 参考片结构版（Shazam 式流程 + 同步歌词形式）
 
-<video src="https://github.com/FIONN191/ego-lite-mg/raw/main/media/ego-lite_v2_26s.mp4" poster="media/posters/v2.jpg" controls muted playsinline width="540"></video>
+<a href="media/ego-lite_v2_26s.mp4"><img src="media/preview_v2.webp" width="540" alt="ego(lite) v2 预览（静音动图，点击观看带声音的完整版）"></a>
 
 [▶ 直接打开 v2（mp4）](media/ego-lite_v2_26s.mp4) · 分镜：[docs/STORYBOARD_v2.md](docs/STORYBOARD_v2.md)
 
 问句 → 圆点 → Dock → 穿进图标 → "Connecting your agent" → 结果卡 → Apple Music 式逐词高亮歌词 → 大字 → 品牌页；视觉节点对齐原音轨的能量点。
 
-> 这里是网页版（约 6–7 Mbps）。全码率母版（v1 ≈ 98 MB、v2 ≈ 43 MB）在本地，未放进仓库。
+> 动图是静音预览；点击图片或下方链接打开带声音的 1080p60 mp4（网页版，约 5–7 Mbps）。全码率母版（v1 ≈ 98 MB、v2 ≈ 43 MB）在本地，未放进仓库。
 
 ## 说明与版权
 
