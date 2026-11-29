@@ -14,21 +14,21 @@
 
 ### v1 · 54 s · 卡点版（128 BPM，Don Toliver《No Pole》）
 
-<a href="media/ego-lite_v1_54s.mp4"><img src="media/preview_v1.webp" width="540" alt="ego(lite) v1 预览（静音动图，点击观看带声音的完整版）"></a>
+https://github.com/user-attachments/assets/96161f65-826a-41a9-afbf-ff58a3d83b9e
 
-[▶ 直接打开 v1（mp4）](media/ego-lite_v1_54s.mp4) · 分镜：[docs/STORYBOARD.md](docs/STORYBOARD.md)
+[⬇ 1080p60 高清版（mp4，35 MB）](media/ego-lite_v1_54s.mp4) · 分镜：[docs/STORYBOARD.md](docs/STORYBOARD.md)
 
 登录墙 → D1 玻璃 logo 爆开 → 继承登录态 → 独立 Space（官网真实界面）→ 一键导入 → 零配置 → 深层穿越 → D2 并行隧道 → 官网真实数据 → ALWAYS FREE → 字标收尾。每一次闪白、冲击波、翻牌都落在真实的鼓点上。
 
 ### v2 · 26 s · 参考片结构版（Shazam 式流程 + 同步歌词形式）
 
-<a href="media/ego-lite_v2_26s.mp4"><img src="media/preview_v2.webp" width="540" alt="ego(lite) v2 预览（静音动图，点击观看带声音的完整版）"></a>
+https://github.com/user-attachments/assets/fae7c8fb-8bf6-44c4-a5ba-afefc2182d7a
 
-[▶ 直接打开 v2（mp4）](media/ego-lite_v2_26s.mp4) · 分镜：[docs/STORYBOARD_v2.md](docs/STORYBOARD_v2.md)
+[⬇ 1080p60 高清版（mp4，23 MB）](media/ego-lite_v2_26s.mp4) · 分镜：[docs/STORYBOARD_v2.md](docs/STORYBOARD_v2.md)
 
 问句 → 圆点 → Dock → 穿进图标 → "Connecting your agent" → 结果卡 → Apple Music 式逐词高亮歌词 → 大字 → 品牌页；视觉节点对齐原音轨的能量点。
 
-> 动图是静音预览；点击图片或下方链接打开带声音的 1080p60 mp4（网页版，约 5–7 Mbps）。全码率母版（v1 ≈ 98 MB、v2 ≈ 43 MB）在本地，未放进仓库。
+> 上面的播放器用的是网页版（720×720，每支 ≤ 10 MB，GitHub 免费账号的附件视频上限）；"高清版"链接是 1080×1080 / 60 fps（约 5–7 Mbps）。全码率母版（v1 ≈ 98 MB、v2 ≈ 43 MB）在本地，未放进仓库。
 
 ## 说明与版权
 
