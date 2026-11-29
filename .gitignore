@@ -1,0 +1,20 @@
+node_modules/
+out/
+/*.mp4
+*.wav
+*.npz
+.DS_Store
+analysis/*.log
+# large / unused scrapes of the site (kept local)
+assets/site/*.webp
+assets/site/cap-*
+assets/site/depth-*
+assets/site/fav-*
+assets/site/chrome-*.svg
+assets/site/apple-icon-light.svg
+assets/site/capture/
+assets/site/icons/
+assets/site/modules/*
+!assets/site/modules/desktop-frame.png
+!assets/site/modules/hardparts_00.png
+!assets/site/modules/hardparts_06.png

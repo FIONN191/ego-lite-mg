@@ -1,0 +1,19 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>ego(lite) MG</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #000; overflow: hidden; }
+  canvas { display: block; }
+</style>
+<script type="importmap">{ "imports": { "three": "/node_modules/three/build/three.module.js" } }</script>
+</head>
+<body>
+<canvas id="c"></canvas>
+<script type="module">
+  const cut = new URLSearchParams(location.search).get("cut") || "v1";
+  import(cut === "v2" ? "/src/main_v2.js" : "/src/main.js");
+</script>
+</body>
+</html>

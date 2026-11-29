@@ -1,0 +1,30 @@
+# BPM 128.000  bar 1.8750s  16th 117.2ms   video t=0 = audio 126.048s
+# legend: K=kick/808 hit  S=snare/clap  h=hat  .=nothing   (lowercase k/s = weaker <0.5)   |  gate = 808 held
+bar  0  t=  0.00s  K ................  S ................  H ................  G ................
+bar  1  t=  1.88s  K ................  S ................  H ................  G ................
+bar  2  t=  3.75s  K ................  S s.........s.....  H .h...h..........  G ................
+bar  3  t=  5.62s  K ................  S ........s....sss  H ....h...........  G ................
+bar  4  t=  7.50s  K KKkKKKK...k.KKKK  S ..s.S...S.ss..ss  H ..h.h.h.h.h.h.h.  G =======.....====  <== D1
+bar  5  t=  9.38s  K .Kk......KKK.KKK  S ss.ssss.S......s  H ..h.h.h.h.h.h.h.  G ===.....========
+bar  6  t= 11.25s  K K.kkKKkKkK....Kk  S .ssss.ssS.S.s.s.  H hhhhhhhhh.hhh.hh  G =========.....==
+bar  7  t= 13.12s  K .KKKKkk.kKKkkKKK  S .ss.S.SsS...S...  H hhh.h.h.h.h.h.h.  G ================
+bar  8  t= 15.00s  K KKKKKKK.....KKKK  S ...sSsssS.S.s.Ss  H ..h.hhhhh.hhh.hh  G =======.....====
+bar  9  t= 16.88s  K KKK......KKKKKKK  S s...s.ssS.S..s..  H hhhhh.h.h.h.hhh.  G ===.....========
+bar 10  t= 18.75s  K KkkkKKkkkk....Kk  S .ssss.SsS.s.s.s.  H .hh.h.h.h.hhh.h.  G =========.....==
+bar 11  t= 20.62s  K KKkKKkkkkKKkkkKK  S .Ss.s.ssSs..s...  H .hhhh.h.h.h.h.h.  G ================
+bar 12  t= 22.50s  K KKKKKKK.....KK.K  S ....S.s.S..ssssS  H ..h.h.hhh.hhh.hh  G =======.....====
+bar 13  t= 24.38s  K .KK......KKKKKKK  S Sss.s.SsS.......  H .hh.h.h.h.hhh.hh  G ===.....========
+bar 14  t= 26.25s  K KkkkKkkkkk....Kk  S ....ssssS.....s.  H ..h.h.h.h.hhh.hh  G =========.....==
+bar 15  t= 28.12s  K .KKkKkkkkKKkkKKK  S ..s..ss.S...s...  H ..h.h.h.h.hhh.hh  G ================
+bar 16  t= 30.00s  K kkkk............  S ..ss........s...  H .h.hhhh..h...hhh  G ===.............
+bar 17  t= 31.88s  K ................  S ........s...s...  H .hh....hhhh.hhh.  G ................
+bar 18  t= 33.75s  K ................  S s.s.....s.......  H .hhh.h..........  G ................
+bar 19  t= 35.62s  K ................  S ................  H ............hhhh  G ................
+bar 20  t= 37.50s  K .K.KKKK.....KKKK  S s..sss..S...s.s.  H h.hhhhhhhhh.hhhh  G =======.....====  <== D2
+bar 21  t= 39.38s  K KKK.....KKKK.KKK  S ...Ss.ssS......s  H ..hhh.hhhhhhhhh.  G ===.....========
+bar 22  t= 41.25s  K KkkkKKkkkk....Kk  S ........S....s..  H ..hhh.h.h.h.hhh.  G =========.....==
+bar 23  t= 43.12s  K kkKKKkkkKKKkkKKK  S ........S.....s.  H ..h.h.h.h.h.h.hh  G ================
+bar 24  t= 45.00s  K KKKKKKK.....KKkK  S ...ss.s.Ss.s..s.  H hhhhh.h.h.h.h.hh  G =======.....====
+bar 25  t= 46.88s  K KKK.....KKKKKKK.  S ss.s.s..S...s.Ss  H hhh.h.hhhhhhhhh.  G ===.....========
+bar 26  t= 48.75s  K KkkKkkkkkk....Kk  S .ss.s...Ss..s.s.  H .hh.h.h.h.h.h.hh  G =========.....==
+bar 27  t= 50.62s  K .KKkKkkKkkKkkKkk  S s...s...S...s.Ss  H ..hhh.h.h.h.h.hh  G ================

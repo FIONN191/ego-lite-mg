@@ -1,0 +1,12 @@
+import puppeteer from 'puppeteer-core';
+import fs from 'node:fs';
+const browser = await puppeteer.launch({ executablePath: '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', headless: 'new', args: ['--no-sandbox'] });
+const page = await browser.newPage();
+await page.goto('https://lite.ego.app/', { waitUntil: 'networkidle2', timeout: 60000 });
+const svg = await page.evaluate(() => document.querySelector('header a svg').outerHTML);
+const d = svg.match(/ d="([^"]+)"/)[1];
+fs.writeFileSync(new URL('../assets/site/logo-lockup.svg', import.meta.url).pathname, `<svg xmlns="http://www.w3.org/2000/svg" width="120.407" height="24" viewBox="0 0 120.407 24"><path fill="#fff" d="${d}"/></svg>`);
+fs.writeFileSync(new URL('../assets/site/logo-path.json', import.meta.url).pathname, JSON.stringify({ viewBox: [0, 0, 120.407, 24], d }));
+const parts = d.split(/(?=M)/);
+console.log('subpaths:', parts.length, parts.map(p => p.slice(0, 22) + '…'));
+await browser.close();
